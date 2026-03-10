@@ -1,0 +1,5 @@
+# tmux plugins (installed via TPM)
+.tmux/plugins/
+
+# macOS
+.DS_Store
